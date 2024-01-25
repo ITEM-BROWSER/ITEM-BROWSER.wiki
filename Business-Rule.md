@@ -1,9 +1,10 @@
 # 🚀 Business Rule
 ![로켓배송3](https://github.com/ka-MS/GodOfJava/assets/108412831/a59e67e0-18f3-4ca8-ae40-a96427d6d8ea)
 
-## 📁 컨벤션
+# 📁 컨벤션
 
-### 📝 Git Commit Message Convention
+## 📝 Git Commit Message Convention
+
 
 1. 커밋 유형
 
@@ -44,9 +45,8 @@
 - 변경 내용 3
 ```
 
----------
 
-### 📝 Class Naming Convention
+## 📝 Class Naming Convention
 
 1. 대문자로 시작
 
@@ -67,9 +67,8 @@
 
 - 클래스 이름은 해당 클래스의 목적이나 역할을 명확하게 반영할 것
 
----------
 
-### 📝 Code Convention
+## 📝 Code Convention
 
 * 구글 자바 코드 컨벤션을 사용합니다.
 
@@ -102,4 +101,3 @@
 
 - 코드의 이해를 돕기 위해 주석을 활용한다. 클래스와 메서드에는 Javadoc 주석을 사용하며, 복잡한 코드 블록에는 설명을 위한 일반 주석을 추가한다.
 
----------
